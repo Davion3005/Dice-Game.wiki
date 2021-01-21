@@ -9,6 +9,7 @@
    * Nhấn nút 'New game'
    * Show popup luật chơi. Ấn đồng ý để bắt đầu chơi.
    * Reset data
+   * Disable nút chọn điểm thắng cuộc
 7. Xoay xúc xắc
 Random dữ liệu 2 con xúc xắc
 Kiểm tra xem có quay trúng mặt 1 hay không
